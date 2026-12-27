@@ -1,11 +1,11 @@
 cask "silo" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.2.3"
-  sha256 arm:   "751e259bc65d3b7b41c17b3d581dcaa3794cc50357fbe3f4bc9b142f692011f9",
-         intel: "7ca7db675f2852ad07a8705e5d09c1e82502491667b6717e98f3a03a46555222"
+  version "1.2.4"
+  sha256 arm:   "dedabb6b6e6c79ed6a0bbdee822cf4b6b9524e412cfc6475a70dc86c7e8dafdd",
+         intel: "178b6078eac98c4fa08a4dd314ea62b1bafe1ae0c9cc4d91fdf8abd665362eb6"
 
-  url "https://github.com/Attumm/silo/releases/download/v1.2.3/Silo-#{version}-macOS-#{arch}.dmg"
+  url "https://github.com/Attumm/silo/releases/download/v1.2.4/Silo-#{version}-macOS-#{arch}.dmg"
   name "Silo"
   desc "Native desktop file and media server for Smart TV, phone, music, e-readers, and WebDAV"
   homepage "https://attumm.github.io/silo/"

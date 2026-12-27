@@ -1,26 +1,26 @@
 class Silo < Formula
   desc "Zero-dependency Go storage and multi-protocol media server"
   homepage "https://github.com/Attumm/silo"
-  version "1.2.3"
+  version "1.2.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Attumm/silo/releases/download/v1.2.3/silo_1.2.3_darwin_arm64.tar.gz"
-      sha256 "aae732bb1f765965e0b9fee07ffb0fd033bc4313a8acd8c46d2004b9bc21157b"
+      url "https://github.com/Attumm/silo/releases/download/v1.2.4/silo_1.2.4_darwin_arm64.tar.gz"
+      sha256 "ba7c8da5b8a26a22b0d8f1630f78380c4740a7ec6d22f0e1eb994450545ec274"
     else
-      url "https://github.com/Attumm/silo/releases/download/v1.2.3/silo_1.2.3_darwin_amd64.tar.gz"
-      sha256 "2130890671b2cf500f6858b72858c7e7fc32ac9e40b4e616a3137126fe08c3cc"
+      url "https://github.com/Attumm/silo/releases/download/v1.2.4/silo_1.2.4_darwin_amd64.tar.gz"
+      sha256 "a582d920b30914643552e0cc365101a254a97edd2340063e315172a2640c6b84"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Attumm/silo/releases/download/v1.2.3/silo_1.2.3_linux_arm64.tar.gz"
-      sha256 "aa7fc7d65921d07a583888ffc5785ea5cc4f41e16ec62628cf4444349a4eea39"
+      url "https://github.com/Attumm/silo/releases/download/v1.2.4/silo_1.2.4_linux_arm64.tar.gz"
+      sha256 "880ece2319286e04084bf9fe9ba6c89bfb0714bc645844414e102eb1d8cdcbfd"
     else
-      url "https://github.com/Attumm/silo/releases/download/v1.2.3/silo_1.2.3_linux_amd64.tar.gz"
-      sha256 "44703a373af146c85539a1f7555e523124945a54c7981b6b84b36b4280df5783"
+      url "https://github.com/Attumm/silo/releases/download/v1.2.4/silo_1.2.4_linux_amd64.tar.gz"
+      sha256 "0ed1c20690b36b8c952f1fd7741b09b595cad11814684b5e877f5875bc3d9860"
     end
   end
 
@@ -29,6 +29,6 @@ class Silo < Formula
   end
 
   test do
-    assert_match "silo v1.2.3", shell_output("#{bin}/silo -version")
+    assert_match "silo v1.2.4", shell_output("#{bin}/silo -version")
   end
 end
